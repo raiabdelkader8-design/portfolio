@@ -1,0 +1,556 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rai Abdelkadir | Portfolio</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="header">
+  <div class="nav">
+    <a href="#accueil" class="logo">RAI<span>.</span></a>
+
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="nav-links">
+      <a href="#accueil" class="active">ACCUEIL</a>
+      <a href="#apropos">À PROPOS</a>
+      <a href="#competences">COMPÉTENCES</a>
+      <a href="#experiences">EXPÉRIENCES</a>
+      <a href="#formations">FORMATIONS</a>
+      <a href="#projet">PROJET</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ACCUEIL -->
+  <section class="page-section hero active" id="accueil">
+
+    <div class="hero-text">
+      <p class="eyebrow">BIENVENUE SUR MON PORTFOLIO</p>
+
+      <h1>Salut ! Je suis<br><span>Rai Abdelkadir.</span></h1>
+
+      <h2>Data Analyst | Informatique</h2>
+
+      <p class="description">
+        Travaillons ensemble !
+
+Passionné par les technologies de l’information, la gestion et le monde professionnel, je souhaite mettre à profit mon parcours académique en informatique ainsi que mes expériences dans les domaines technique, commercial et administratif. Polyvalent, rigoureux et doté d’une grande capacité d’adaptation, j’apprécie les défis, le travail en équipe et la recherche de solutions efficaces. Mon ambition est de contribuer activement au développement et à la performance d'une entreprise, en mettant mes compétences, mon sérieux et ma motivation au service de nouveaux projets et responsabilités.
+      </p>
+
+      <div class="actions">
+        <button class="btn" data-page="apropos">Découvrir mon profil</button>
+        <button class="btn secondary" data-page="contact">Me contacter</button>
+      </div>
+
+      <p class="location">📍 Lyon, France</p>
+    </div>
+
+    <div class="dashboard-container">
+
+    <div class="dashboard-header">
+        <span class="dashboard-label">DATA ANALYTICS</span>
+        <h3>Analyse de mon parcours académique</h3>
+        <p>Visualisation de mon évolution universitaire de 2010 à 2015.</p>
+    </div>
+
+    <div class="dashboard-stats">
+        <div class="dashboard-stat">
+            <span>Moyenne générale</span>
+            <strong>10,90/20</strong>
+        </div>
+
+        <div class="dashboard-stat">
+            <span>Crédits validés</span>
+            <strong>555</strong>
+        </div>
+
+        <div class="dashboard-stat">
+            <span>Meilleure moyenne</span>
+            <strong>11,81/20</strong>
+        </div>
+    </div>
+
+    <div class="charts-grid">
+
+        <div class="chart-card">
+            <h4>Évolution des moyennes</h4>
+            <canvas id="gradesChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h4>Crédits obtenus par année</h4>
+            <canvas id="creditsChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h4>Répartition des crédits</h4>
+            <canvas id="distributionChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h4>Progression globale</h4>
+            <canvas id="progressChart"></canvas>
+        </div>
+
+    </div>
+</div>
+
+  </section>
+
+  <!-- À PROPOS -->
+  <section class="page-section section" id="apropos">
+
+    <p class="kicker">QUI SUIS-JE ?</p>
+    <h2>À propos <span>de moi</span></h2>
+
+    <div class="about-content">
+      <p>
+Titulaire d'un Master en informatique, spécialisé en Génie Logiciel, et diplômé de l'Université Abou Bekr Belkaid de Tlemcen, je possède une formation pluridisciplinaire couvrant le développement logiciel et web, les bases de données, les réseaux informatiques et les systèmes d'information.
+
+Mon parcours professionnel m'a également permis d'acquérir une expérience diversifiée dans l'administration des systèmes et réseaux, le support informatique, la gestion administrative, le suivi des stocks, le reporting et les activités commerciales.
+
+Polyvalent, rigoureux et doté d'une grande capacité d'adaptation, je sais associer compétences techniques, sens de l'organisation et esprit d'initiative. Je souhaite aujourd'hui mettre mes connaissances et mon expérience au service d'une entreprise, dans les domaines de l'informatique, du développement, de la gestion, de l'administration ou du commerce, tout en continuant à évoluer et à relever de nouveaux défis professionnels.
+      </p>
+
+    </div>
+
+    <div class="stats">
+  <div><strong>Master</strong><span>Génie logiciel</span></div>
+  <div><strong>SQL</strong><span>Bases de données</span></div>
+  <div><strong>Excel</strong><span>Bureautique & reporting</span></div>
+  <div><strong>Windows</strong><span>Administration systèmes</span></div>
+  <div><strong>Réseaux</strong><span>Administration informatique</span></div>
+  <div><strong>Gestion</strong><span>Administration & stocks</span></div>
+  <div><strong>Commerce</strong><span>Relation client</span></div>
+</div>
+
+  </section>
+
+  <!-- COMPÉTENCES -->
+  <section class="page-section section light" id="competences">
+
+    <p class="kicker">MON SAVOIR-FAIRE</p>
+    <h2>Mes <span>compétences</span></h2>
+
+  
+<div class="grid">
+
+  <article class="card">
+    <div class="card-icon">▤</div>
+    <h3>Bases de données</h3>
+    <p>
+      Connaissances en conception, organisation et gestion
+      des bases de données relationnelles, avec utilisation
+      de SQL et MySQL.
+    </p>
+    <div class="tags">SQL · MySQL · SGBD · Modélisation</div>
+  </article>
+
+  <article class="card">
+    <div class="card-icon">⌘</div>
+    <h3>Développement informatique</h3>
+    <p>
+      Formation universitaire en génie logiciel et technologies
+      web, avec des connaissances en programmation,
+      algorithmique et conception d'applications.
+    </p>
+    <div class="tags">Génie logiciel · Développement web · Algorithmique</div>
+  </article>
+
+  <article class="card">
+    <div class="card-icon">▥</div>
+    <h3>Systèmes et réseaux</h3>
+    <p>
+      Expérience en administration des environnements Windows,
+      gestion des réseaux, maintenance des systèmes,
+      sauvegardes et assistance aux utilisateurs.
+    </p>
+    <div class="tags">Windows Server · Réseaux · Maintenance · Support</div>
+  </article>
+
+  <article class="card">
+    <div class="card-icon">▦</div>
+    <h3>Gestion administrative et reporting</h3>
+    <p>
+      Suivi administratif, gestion des dossiers et des registres,
+      traitement de l'information, reporting et coordination
+      avec les différents services.
+    </p>
+    <div class="tags">Excel · Reporting · Suivi administratif</div>
+  </article>
+
+  <article class="card">
+    <div class="card-icon">▣</div>
+    <h3>Gestion commerciale et logistique</h3>
+    <p>
+      Expérience en relation client, accompagnement commercial,
+      gestion des stocks, suivi des marchandises et contrôle
+      des entrées et sorties.
+    </p>
+    <div class="tags">Commerce · Relation client · Stocks · Logistique</div>
+  </article>
+
+  <article class="card">
+    <div class="card-icon">✦</div>
+    <h3>Qualités professionnelles</h3>
+    <p>
+      Polyvalent et adaptable, avec un bon sens de l'organisation,
+      de la rigueur et des responsabilités. Capacité à travailler
+      en équipe et à gérer différentes missions.
+    </p>
+    <div class="tags">Rigueur · Autonomie · Adaptabilité · Esprit d'équipe</div>
+  </article>
+
+  <article class="card">
+    <div class="card-icon">文</div>
+    <h3>Langues</h3>
+    <p>
+      Arabe : langue maternelle.<br>
+      Français : niveau avancé.<br>
+      Anglais : niveau avancé.
+    </p>
+    <div class="tags">Arabe · Français · Anglais</div>
+  </article>
+
+</div>
+
+  </section>
+
+  <!-- EXPÉRIENCES -->
+  <section class="page-section section dark" id="experiences">
+
+    <p class="kicker">MON PARCOURS PROFESSIONNEL</p>
+    <h2>Mes <span>expériences</span></h2>
+
+   
+<div class="timeline">
+
+  <article>
+    <span>SEPTEMBRE 2025 – AUJOURD'HUI · FRANCE</span>
+    <h3>Aide monteur en ventilation</h3>
+    <h4>AIR 9</h4>
+    <p>
+      Participation aux travaux de montage, d'assemblage et d'installation
+      de systèmes de ventilation et d'équipements CVC.
+      Contribution à la pose et au raccordement des gaines de ventilation,
+      à l'installation des moteurs et des équipements techniques.
+      Préparation du matériel et des outils nécessaires aux interventions,
+      respect des plans d'exécution et des consignes de sécurité.
+      Collaboration avec les équipes techniques pour assurer
+      la qualité et le bon déroulement des installations.
+    </p>
+  </article>
+
+  <article>
+    <span>DÉCEMBRE 2022 – MARS 2024 · ALGÉRIE</span>
+    <h3>Ingénieur informatique</h3>
+    <h4>SARL KORTISO</h4>
+    <p>
+      Administration et maintenance de l'infrastructure informatique
+      de l'entreprise, comprenant les serveurs Windows et les postes
+      de travail des utilisateurs.
+      Gestion des comptes utilisateurs, des droits d'accès et des
+      ressources réseau. Installation, configuration et mise à jour
+      des systèmes et logiciels informatiques.
+      Surveillance du bon fonctionnement des équipements,
+      réalisation des sauvegardes et participation à la sécurisation
+      des données. Assistance technique aux utilisateurs,
+      diagnostic et résolution des incidents matériels et logiciels.
+    </p>
+  </article>
+
+  <article>
+    <span>MAI 2016 – SEPTEMBRE 2019 · ALGÉRIE</span>
+    <h3>Agent administratif / Responsable des magasins</h3>
+    <h4>TEIXEIRA DUARTE</h4>
+    <p>
+      Assurer le suivi administratif du personnel et la gestion
+      des documents et dossiers internes.
+      Contrôler les mouvements de marchandises et de matériaux,
+      enregistrer les entrées et sorties de stock et tenir à jour
+      les registres de suivi.
+      Vérifier la disponibilité du matériel, participer aux inventaires
+      et assurer le suivi des approvisionnements.
+      Élaborer des états de suivi et des reportings périodiques.
+      Coordination avec les services comptabilité, paie,
+      administration et logistique afin de faciliter la circulation
+      des informations et le bon fonctionnement des activités.
+    </p>
+  </article>
+
+  <article>
+    <span>DÉCEMBRE 2015 – MAI 2016 · ALGÉRIE</span>
+    <h3>Agent commercial</h3>
+    <h4>SALAMA ASSURANCE</h4>
+    <p>
+      Accueil, information et accompagnement des clients
+      dans le choix des produits et contrats d'assurance.
+      Présentation des offres commerciales, conseil et
+      participation à la commercialisation des contrats.
+      Constitution, gestion et suivi des dossiers clients,
+      notamment les déclarations de sinistres et les demandes
+      d'indemnisation.
+      Suivi des demandes, traitement des informations
+      administratives et maintien d'une relation client de qualité.
+    </p>
+  </article>
+
+  <article>
+    <span>JUILLET 2014 · ALGÉRIE</span>
+    <h3>Stagiaire développeur web</h3>
+    <h4>OPGI – Office de Promotion et de Gestion Immobilière</h4>
+    <p>
+      Participation à la conception et au développement d'un site web
+      destiné à faciliter la communication interne au sein de l'organisme.
+      Contribution à l'organisation et à la structuration des informations,
+      à la mise en place d'un système de gestion des accès utilisateurs
+      et à la sécurisation de la consultation des documents.
+      Découverte et mise en pratique des étapes de conception,
+      de développement et de mise en œuvre d'une solution web
+      répondant aux besoins de l'organisation.
+    </p>
+  </article>
+
+</div>
+
+  </section>
+
+  <!-- FORMATIONS -->
+  <section id="formations" class="section">
+    <div class="section-container">
+        <h2>Mon parcours <span>académique</span></h2>
+
+       
+<div class="academic-summary">
+
+    <div class="academic-stat">
+        <h3>10,90/20</h3>
+        <p>Moyenne générale</p>
+    </div>
+
+    <div class="academic-stat">
+        <h3>555</h3>
+        <p>Crédits validés</p>
+    </div>
+
+    <div class="academic-stat">
+        <h3>5</h3>
+        <p>Années universitaires</p>
+    </div>
+
+    <div class="academic-stat">
+        <h3>11,81/20</h3>
+        <p>Meilleure moyenne annuelle</p>
+    </div>
+
+</div>
+
+<div class="academic-timeline">
+
+    <article class="academic-card">
+        <span class="academic-year">2014-2015 · ALGÉRIE</span>
+        <h3>Master 2 — Génie Logiciel</h3>
+        <p>
+            Spécialisation en ingénierie logicielle et conception
+            de solutions informatiques. Approfondissement des
+            méthodes de développement, de la conception
+            d'applications, de l'organisation des systèmes
+            logiciels et de la gestion de projets informatiques.
+            Formation axée sur l'analyse des besoins,
+            la structuration des applications et la qualité
+            des solutions développées.
+        </p>
+        <div class="academic-details">
+            <span>Moyenne : 11,81/20</span>
+            <span>90 crédits</span>
+            <span class="academic-status">Diplômé</span>
+        </div>
+    </article>
+
+    <article class="academic-card">
+        <span class="academic-year">2013-2014 · ALGÉRIE</span>
+        <h3>Master 1 — Génie Logiciel</h3>
+        <p>
+            Approfondissement des connaissances en développement
+            logiciel, bases de données avancées, intelligence
+            artificielle et systèmes distribués.
+            Étude des architectures logicielles, de la conception
+            des systèmes informatiques, du traitement de
+            l'information et des méthodes de résolution
+            de problèmes complexes.
+        </p>
+        <div class="academic-details">
+            <span>Moyenne : 11,46/20</span>
+            <span>120 crédits</span>
+            <span class="academic-status">Admis</span>
+        </div>
+    </article>
+
+    <article class="academic-card">
+        <span class="academic-year">2012-2013 · ALGÉRIE</span>
+        <h3>Licence 3 — Technologies Web</h3>
+        <p>
+            Formation orientée vers le développement web
+            et les technologies de l'information.
+            Étude de la programmation web, du langage XML,
+            des réseaux informatiques et des systèmes répartis.
+            Acquisition de connaissances en conception
+            de solutions web, structuration des données
+            et communication entre systèmes informatiques.
+        </p>
+        <div class="academic-details">
+            <span>Moyenne : 10,28/20</span>
+            <span>180 crédits</span>
+            <span class="academic-status">Diplômé</span>
+        </div>
+    </article>
+
+    <article class="academic-card">
+        <span class="academic-year">2011-2012 · ALGÉRIE</span>
+        <h3>Licence — Informatique (S3-S4)</h3>
+        <p>
+            Acquisition des fondamentaux de l'informatique :
+            algorithmique, structures de données, bases de données,
+            systèmes d'exploitation et programmation orientée objet.
+            Développement du raisonnement logique, de la capacité
+            d'analyse et de la compréhension des mécanismes
+            de fonctionnement des systèmes informatiques.
+        </p>
+        <div class="academic-details">
+            <span>Moyenne : 10,83/20</span>
+            <span>120 crédits</span>
+            <span class="academic-status">Admis</span>
+        </div>
+    </article>
+
+    <article class="academic-card">
+        <span class="academic-year">2010-2011 · ALGÉRIE</span>
+        <h3>Master 1 — Systèmes dynamiques et applications</h3>
+        <p>
+            Parcours scientifique pluridisciplinaire axé sur
+            les mathématiques et les méthodes quantitatives.
+            Étude des statistiques, de l'algèbre, de l'analyse
+            mathématique et des applications informatiques.
+            Développement des capacités de raisonnement
+            scientifique, d'analyse et de résolution de problèmes.
+        </p>
+        <div class="academic-details">
+            <span>Moyenne : 10,14/20</span>
+            <span>45 crédits</span>
+            <span class="academic-status">Admis avec dettes</span>
+        </div>
+    </article>
+
+</div>
+
+</section>
+  <!-- PROJET -->
+  <section class="page-section section" id="projet">
+
+    <p class="kicker">ILLUSTRATION TECHNIQUE</p>
+    <h2>Mon projet <span>Data</span></h2>
+
+    <div class="project">
+
+      <div class="database">
+
+        <div class="table">
+          <h3>PROFIL</h3>
+          <p>id_profil : PK</p>
+          <p>nom</p>
+          <p>prénom</p>
+          <p>email</p>
+        </div>
+
+        <div class="relation">↓ RELATION ↓</div>
+
+        <div class="table">
+          <h3>EXPÉRIENCES</h3>
+          <p>id_experience : PK</p>
+          <p>id_profil : FK</p>
+          <p>poste</p>
+          <p>entreprise</p>
+        </div>
+
+        <div class="relation">↓</div>
+
+        <div class="table">
+          <h3>COMPÉTENCES</h3>
+          <p>id_competence : PK</p>
+          <p>id_profil : FK</p>
+          <p>nom_competence</p>
+        </div>
+
+      </div>
+
+      <div class="project-text">
+        <h3>Modélisation d'une base de données relationnelle</h3>
+
+        <p>
+          Exemple de structuration de données autour d'un profil,
+          de ses expériences professionnelles et de ses compétences.
+        </p>
+
+        <p>
+          Cette représentation illustre les notions de tables,
+          de clés primaires (PK) et de clés étrangères (FK).
+        </p>
+
+        <p class="note">
+          Exemple pédagogique de modèle relationnel, et non
+          une base de données actuellement déployée.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="page-section contact" id="contact">
+
+    <p class="kicker">RESTONS EN CONTACT</p>
+
+    <h2>Construisons<br><span>quelque chose ensemble.</span></h2>
+
+    <p>
+     Vous avez un projet, une opportunité professionnelle ou une collaboration à me proposer ? Je serais ravi d'échanger avec vous, de partager mes compétences et de mettre mon expérience au service de nouveaux défis. N'hésitez pas à me contacter, chaque nouvelle rencontre peut être le début d'une belle collaboration !
+    </p>
+
+    <div class="contact-info">
+      <a href="mailto:r.abdelkadir@outlook.com">
+        ✉ r.abdelkadir@outlook.com
+      </a>
+
+      <a href="tel:+33605639835">
+        ☎ 06 05 63 98 35
+      </a>
+
+      <span>📍 Lyon, France</span>
+    </div>
+
+    <a href="mailto:r.abdelkadir@outlook.com" class="btn">
+      Envoyer un email
+    </a>
+
+  </section>
+
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Rai Abdelkadir</p>
+  <button data-page="accueil">Retour à l'accueil ↑</button>
+</footer>
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+</body>
+</html>
