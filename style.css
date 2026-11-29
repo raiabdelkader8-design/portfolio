@@ -752,6 +752,47 @@ header {
   padding-left: 15px;
 }
 
+/* Espace entre deux projets */
+.project + .project {
+  margin-top: 90px;
+}
+
+/* Liste de points clés */
+.project-text ul {
+  list-style: none;
+  margin-bottom: 22px;
+}
+
+.project-text li {
+  position: relative;
+  padding: 6px 0 6px 22px;
+  color: var(--text-muted);
+}
+
+.project-text li::before {
+  content: "▹";
+  position: absolute;
+  left: 0;
+  color: var(--accent-teal);
+}
+
+/* Bouton du projet (même style que le bouton Contact) */
+.project-text .btn {
+  display: inline-block;
+  background: white;
+  color: var(--bg-abyss);
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-weight: 700;
+  transition: 0.25s;
+}
+
+.project-text .btn:hover {
+  background: var(--accent-teal);
+  color: white;
+  transform: translateY(-2px);
+}
+
 /* =================================
    CONTACT
 ================================= */
